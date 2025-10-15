@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jacobus van Duin — Portfolio</title>
+  <meta name="description" content="Portfolio of Jacobus van Duin — projects, skills, and contact information." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.ico" />
+</head>
+<body>
+  <!-- Skip link for keyboard users -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Home">
+        <span class="brand__logo" aria-hidden="true">JvD</span>
+        <span class="brand__text">Jacobus van Duin</span>
+      </a>
+
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" role="navigation" aria-label="Primary">
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn" href="assets/Jacobus-van-Duin-CV.pdf" target="_blank" rel="noopener">Résumé</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <h1>Hi, I’m Jacobus — a physical therapist who likes spend some spare time dipping his toes into coding and building clear, human-friendly interfaces.</h1>
+          <p>I enjoy HTML, CSS, JavaScript, React, and bringing ideas to life fast with clean, accessible code.</p>
+          <div class="hero__cta">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn--ghost" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+        <figure class="hero__art">
+          <img src="assets/hero-logo.jpg" alt="image of code on a screen" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section__header">
+          <h2>Selected Projects</h2>
+          <p>Each card links to a live demo and source.</p>
+        </header>
+
+        <div class="grid projects">
+          <!-- Project card 1 -->
+          <article class="card">
+            <img src="assets/project-1.jpg" alt="Screenshot of Project One interface" loading="lazy">
+            <div class="card__body">
+              <h3>Project One</h3>
+              <p>Project for codecademy, where an html file needed styling through css</p>
+              <ul class="tags" aria-label="Technologies used">
+                <li>HTML</li><li>CSS</li><li>JS</li>
+              </ul>
+            </div>
+            <div class="card__actions">
+              <a class="btn btn--sm" href="#" target="_blank" rel="noopener">Live</a>
+              <a class="btn btn--sm btn--ghost" href="#" target="_blank" rel="noopener">Code</a>
+            </div>
+          </article>
+
+          <!-- Project card 2 -->
+          <article class="card">
+            <img src="assets/project-2.jpg" alt="Screenshot of Project Two dashboard" loading="lazy">
+            <div class="card__body">
+              <h3>Project Two</h3>
+              <p>A little program for programmers to eleviate stress and back pain (run in terminal)</p>
+              <ul class="tags"><li>Node</li><li>Express</li><li>API</li></ul>
+            </div>
+            <div class="card__actions">
+              <a class="btn btn--sm" href="#" target="_blank" rel="noopener">Live</a>
+              <a class="btn btn--sm btn--ghost" href="#" target="_blank" rel="noopener">Code</a>
+            </div>
+          </article>
+
+          <!-- Project card 3 -->
+          <article class="card">
+            <img src="assets/project-3.jpg" alt="Screenshot of Project Three mobile view" loading="lazy">
+            <div class="card__body">
+              <h3>Project Three</h3>
+              <p>A website base for a physical business i own</p>
+              <ul class="tags"><li>React</li><li>Vite</li><li>SPA</li></ul>
+            </div>
+            <div class="card__actions">
+              <a class="btn btn--sm" href="#" target="_blank" rel="noopener">Live</a>
+              <a class="btn btn--sm btn--ghost" href="#" target="_blank" rel="noopener">Code</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section--alt">
+      <div class="container grid grid--2">
+        <div>
+          <h2>About</h2>
+          <p>I’m a physical therapist/movement coach who is dipping his toes in coding. I value clarity, small iterations, and pragmatic solutions.</p>
+          <ul class="bullets">
+            <li><strong>Core:</strong> HTML, CSS, JavaScript, DOM, Git/GitHub</li>
+            <li><strong>Learning:</strong> React, Node, testing</li>
+            <li><strong>Interests:</strong> developer wellbeing, ergonomic micro-break tooling</li>
+          </ul>
+        </div>
+        <figure class="about__photo">
+          <img src="assets/profile.jpg" alt="Portrait of Jacobus" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section__header">
+          <h2>Contact</h2>
+          <p>Prefer email? That works great.</p>
+        </header>
+
+        <form class="contact" action="https://formspree.io/f/your-id" method="POST">
+          <label>
+            <span>Name</span>
+            <input name="name" required autocomplete="name" />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+
+          <button class="btn" type="submit">Send Message</button>
+          <p class="muted">Or email me at <a href="jacob@jacobvanduin.com">jacob@jacobvanduin.com</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Jacobus van Duin</p>
+      <ul class="social" aria-label="Social links">
+        <li><a href="https://www.github.com/cobusdal" aria-label="GitHub">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
